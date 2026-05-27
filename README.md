@@ -26,7 +26,7 @@ The source code is released under the MIT License. See `LICENSE`.
 Python 3.10 or newer is recommended.
 
 ```bash
-git clone https://github.com/<your-github-username>/transport-aware-ozone-field-estimation.git
+git clone https://github.com/wxl112/transport-aware-ozone-field-estimation.git
 cd transport-aware-ozone-field-estimation
 python -m venv .venv
 source .venv/bin/activate
