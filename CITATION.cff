@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: Dynamic Transport-Aware Spatiotemporal Graph Transformer for High-Resolution Urban Ozone Field Estimation
+message: Please cite the accompanying manuscript after publication.
+type: software
+authors:
+  - family-names: Wang
+    given-names: Xianlong
+  - family-names: Han
+    given-names: Ke
+  - family-names: Hu
+    given-names: Weijian
+license: MIT
+repository-code: https://github.com/<your-github-username>/transport-aware-ozone-field-estimation
